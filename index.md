@@ -27,7 +27,7 @@ Before my PhD, I was a Research Assistant at Myongji University, South Korea (20
 ### Recent News
 
 - **Nov '26**: My oral presenattion titled *"Pores and Polymers by Design: 3D Printing Foams Graded in Porosity and Composition"* won the best oral presnetation at the 10th KonDokPAN doctoral conference.
-- **2026**: Published our work on explaining how to tune the mechanical response of a polymer foam by controlling the polymerisation strategies. [Read more] (https://doi.org/YOUR-DOI)
+- **2026**: Published our work on explaining how to tune the mechanical response of a polymer foam by controlling the polymerisation strategies. [Read more] (hhttps://doi.org/10.1002/adem.71225)
 - **May '26**: Presented the latest results of printing functionally graded foams at Microfluidic Horizons 2026, Italy.
 
 ### Publications
