@@ -3,7 +3,7 @@ layout: default
 title: Abhishek Viswanath
 ---
 
-![Abhishek Viswanath](photo.jpg){: width="200"}
+![Abhishek Viswanath](photo.png){: width="200"}
 
 [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) | [Google Scholar](https://scholar.google.com/citations?user=YOUR-ID) | [ORCID](https://orcid.org/0000-0002-7892-9587) | [ResearchGate](https://www.researchgate.net/profile/YOUR-HANDLE)
 
